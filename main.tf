@@ -1,4 +1,4 @@
 resource "azurerm_resource_group" "name" {
-  name = "rg5"
-  location = "west europe"
+  name = "rg8989"
+  location = "central india"
 }
